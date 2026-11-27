@@ -5,7 +5,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vladimir-antropov)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:delaverk@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mike_ainsel)
-![Location](https://img.shields.io/badge/Spain-FFC400?style=flat-square&logo=googlemaps&logoColor=black)
+![Location](https://img.shields.io/badge/Bilbao%2C%20Spain-FFC400?style=flat-square&logo=googlemaps&logoColor=black)
+![Work permit](https://img.shields.io/badge/Spanish%20work%20permit-Highly%20Qualified%20Professional-2E7D32?style=flat-square)
 
 ## About
 
@@ -86,11 +87,11 @@ Sole infrastructure engineer, responsible for Hetzner bare metal, AWS and GCP, C
 ### Senior Systems Engineer (DevOps) — EPAM Systems
 *Nov 2018 – Aug 2022 · Clients: Amway, Clarivate*
 
-- **Amway:** built the AWS and Kubernetes infrastructure for a move to a microservice architecture, and made CI more than 3× faster by migrating the pipelines to GitHub Actions.
-- **Clarivate:** designed and delivered a scalable CI solution.
-- Made CI/CD, Terraform-based IaC, immutable images (Packer), and quality gates the default delivery model on client projects, across test, development, and production environments.
+- Automated AWS infrastructure for Kubernetes workloads across test, development, and production, supporting Amway's move to a microservice architecture.
+- Built scalable CI pipelines for both clients; for Amway, made CI more than 3× faster by migrating the pipelines to GitHub Actions.
+- Made CI/CD, Terraform-based IaC, immutable images (Packer), and quality gates the default delivery model on client projects.
+- Troubleshot performance bottlenecks across environments and wrote the runbooks and guides the delivery teams worked from.
 - Led a team of 3 engineers for a year: mentored new joiners and was the direct technical contact for clients and vendors.
-- Wrote the runbooks and operations guides the delivery teams worked from.
 
 ### Systems Engineer — IQMEN IBS
 *May 2014 – Nov 2018 · Telecom client*
@@ -107,6 +108,6 @@ Specialist degree (5-year), Automated Information Processing and Control Systems
 
 ## Languages
 
-Russian (native) · English (B2+) · Spanish (B1) · Norwegian (A2)
+Russian (native) · English (C1) · Spanish (B1) · Norwegian (A2)
 
 📄 Full CV as PDF: [Vladimir-Antropov-CV.pdf](Vladimir-Antropov-CV.pdf)
