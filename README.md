@@ -10,7 +10,7 @@
 
 ## About
 
-Senior DevOps Engineer with 12 years in production infrastructure, the last 4 as the sole infrastructure engineer at [MiLaboratories](https://milaboratories.com), a bioinformatics SaaS company. I run a 19-server Hetzner bare-metal fleet and AWS EKS with ArgoCD GitOps, Terraform and Ansible, plus a self-hosted CI platform for 32 repositories. I built the Helm and IaC delivery that installs the product into customer AWS and GCP accounts in 20–30 minutes, now used by ~30 customers including 4 global top-20 pharma companies.
+Senior DevOps Engineer with 12 years in production infrastructure, the last 4 as the sole infrastructure engineer at [MiLaboratories](https://milaboratories.com), a bioinformatics SaaS company. I run a 19-server Hetzner bare-metal fleet and AWS EKS with ArgoCD GitOps, Terraform and Ansible, plus a self-hosted CI platform for 32 repositories. I built the Helm and IaC delivery that installs the product into customer AWS and GCP accounts in 20–30 minutes, in use across many live customer installations.
 
 ## Tech Stack
 
@@ -66,7 +66,7 @@ Sole infrastructure engineer, responsible for Hetzner bare metal, AWS and GCP, C
 **Delivery into customer environments**
 
 - Cut customer installation from a multi-day manual setup to a one-step deployment that installs the full platform into a customer's AWS or GCP account in 20–30 minutes, with least-privilege IAM.
-- Support ~30 live customer installations on AWS, GCP, and on-premises Kubernetes, including 4 global top-20 pharma companies.
+- Support live customer installations on AWS, GCP, and on-premises Kubernetes.
 - Maintain the platform's open-source Helm chart ([Artifact Hub](https://artifacthub.io/packages/helm/platforma/platforma)) and the Terraform and CloudFormation code that provisions the infrastructure around it.
 
 **CI/CD and developer experience**
@@ -77,7 +77,7 @@ Sole infrastructure engineer, responsible for Hetzner bare metal, AWS and GCP, C
 **Security and access**
 
 - Replaced per-person cloud accounts with organization-wide SSO through Google Workspace, covering cloud consoles, Kubernetes, and dashboards: onboarding and offboarding became a single action.
-- Built automated guardrails (git hooks and CI checks backed by a central list of protected terms) that block customer-identifying data from reaching public open-source repositories.
+- Built automated guardrails (git hooks and CI checks backed by a central list of protected terms) that keep sensitive data out of public open-source repositories.
 
 **Observability and incident response**
 
