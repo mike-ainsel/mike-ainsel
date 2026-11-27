@@ -1,6 +1,6 @@
-# Vladimir Antropov — Senior Systems Engineer
+# Vladimir Antropov — Senior DevOps Engineer
 
-> Cloud and bare-metal infrastructure, CI/CD, and observability for production platforms.
+> Kubernetes, GitOps, AWS/GCP, Terraform and bare metal: production platforms that are automated, observable and repeatable.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vladimir-antropov)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:delaverk@gmail.com)
@@ -9,7 +9,7 @@
 
 ## About
 
-Systems Engineer with 10+ years building and operating cloud and bare-metal infrastructure. At MiLaboratories I own the platform end to end — AWS and Hetzner Kubernetes, CI/CD, observability, and incident response — for a bioinformatics product. I'm driven by reliable, automated, well-documented systems and by communicating clearly across engineering, management, and customers.
+Senior DevOps Engineer with 12 years in production infrastructure, the last 4 as the sole infrastructure engineer at [MiLaboratories](https://milaboratories.com), a bioinformatics SaaS company. I run a 19-server Hetzner bare-metal fleet and AWS EKS with ArgoCD GitOps, Terraform and Ansible, plus a self-hosted CI platform for 32 repositories. I built the Helm and IaC delivery that installs the product into customer AWS and GCP accounts in 20–30 minutes, now used by ~30 customers including 4 global top-20 pharma companies.
 
 ## Tech Stack
 
@@ -25,7 +25,8 @@ Systems Engineer with 10+ years building and operating cloud and bare-metal infr
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
 
-**IaC & automation**
+**IaC, GitOps & automation**
+![ArgoCD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 ![Packer](https://img.shields.io/badge/Packer-02A8EF?style=flat-square&logo=packer&logoColor=white)
@@ -35,7 +36,6 @@ Systems Engineer with 10+ years building and operating cloud and bare-metal infr
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![VictoriaMetrics](https://img.shields.io/badge/VictoriaMetrics-621773?style=flat-square&logo=victoriametrics&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-F5A800?style=flat-square&logo=grafana&logoColor=black)
 
 **Data & storage**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -51,35 +51,62 @@ Systems Engineer with 10+ years building and operating cloud and bare-metal infr
 
 ## Experience
 
-### MiLaboratories — Senior Systems Engineer
-*Aug 2022 – Present*
+### Senior DevOps / Systems Engineer — MiLaboratories
+*Aug 2022 – Present · Remote · Bioinformatics SaaS and self-hosted platform*
 
-- Own the cloud and on-premise infrastructure that runs the company's bioinformatics platform across production, development, and research environments — responsible for its reliability, security, and scaling.
-- Rolled out organisation-wide single sign-on, replacing per-person cloud accounts with one centralised Google Workspace login — cutting credential-management overhead and speeding up team onboarding and offboarding.
-- Set up automatic scaling of the compute clusters so heavy analysis jobs get resources on demand and idle capacity is released — reducing cloud spend and removing manual capacity planning.
-- Built an on-premise (bare-metal) cluster to run heavy compute outside the cloud, lowering infrastructure cost for sustained workloads.
-- Set up the automated build-and-test servers for Linux and macOS, giving developers faster and more reliable CI feedback.
-- Created one-step automated deployment that installs the platform on a customer's cluster in minutes instead of a manual setup, with tightly scoped access permissions.
-- Run the monitoring and logging stack and lead incident response, keeping production stable by detecting and resolving outages and performance issues quickly.
+Sole infrastructure engineer, responsible for Hetzner bare metal, AWS and GCP, CI/CD, and delivery of the product into customer cloud accounts.
 
-**Key technologies:** AWS (EKS, EC2, RDS, Lambda, S3, Route53, ELB, EFS, FSx for Lustre), Terraform, Ansible, Packer, Kubernetes, Helm, Karpenter, Kueue, k3s, Rook Ceph, GitHub Actions, Prometheus, Grafana, VictoriaMetrics, Loki, Python, Go.
+**Platform**
 
-### EPAM Systems — Senior Systems Engineer
-*Nov 2018 – Aug 2022 · Customers: Amway, Clarivate*
+- Built and run a 15-node bare-metal Kubernetes cluster (k3s, Rook Ceph with ~0.5 PB raw storage, GPU nodes) on Hetzner, part of a 19-server fleet that keeps heavy compute and CI off on-demand cloud pricing.
+- Added node autoscaling (Karpenter on EKS) and batch job queueing (Kueue) so analysis pipelines get nodes on demand and idle capacity is released automatically.
+- Moved all cluster workloads to GitOps: 90+ ArgoCD Applications and 24 ApplicationSets across the EKS and Hetzner clusters, with Renovate keeping charts and images up to date.
 
-- Automated all phases of AWS infrastructure — test, development, and production — for Kubernetes-based workloads, applying CI/CD, Infrastructure as Code, immutable infrastructure, and quality gates.
-- Led a team of 3 engineers for a year, mentoring newcomers and liaising directly with customers and vendors.
-- Authored technical guides and runbooks and troubleshot cross-environment performance bottlenecks to keep production reliable.
+**Delivery into customer environments**
 
-**Key technologies:** AWS (EC2, RDS, Lambda, EFS, EKS, ECS, ElastiCache, S3, Route53, ELB), Kubernetes, Rancher, Terraform, Ansible, Packer, PostgreSQL, MySQL, Elasticsearch, Apache Solr, Prometheus, Grafana, Zabbix, GitHub Actions, Atlassian (Bamboo, Jira, Confluence), Python, Go.
+- Cut customer installation from a multi-day manual setup to a one-step deployment that installs the full platform into a customer's AWS or GCP account in 20–30 minutes, with least-privilege IAM.
+- Support ~30 live customer installations on AWS, GCP, and on-premises Kubernetes, including 4 global top-20 pharma companies.
+- Maintain the platform's open-source Helm chart ([Artifact Hub](https://artifacthub.io/packages/helm/platforma/platforma)) and the Terraform and CloudFormation code that provisions the infrastructure around it.
 
-> Earlier roles (2014–2018, systems engineering) are omitted here for brevity — available on request or via [LinkedIn](https://www.linkedin.com/in/vladimir-antropov).
+**CI/CD and developer experience**
+
+- Run the CI platform for 32 repositories (~7,500 GitHub Actions runs a month): self-hosted runners on Hetzner Kubernetes (ARC), a Mac mini fleet provisioned with Ansible, and on-demand Windows and Linux runners on EC2.
+- Cut median main-branch pipeline time by 33% (9.1 to 6.1 min) and merge-queue time by 44% (3.4 to 1.9 min) by moving CI runners from AWS to the Hetzner cluster.
+
+**Security and access**
+
+- Replaced per-person cloud accounts with organization-wide SSO through Google Workspace, covering cloud consoles, Kubernetes, and dashboards: onboarding and offboarding became a single action.
+- Built automated guardrails (git hooks and CI checks backed by a central list of protected terms) that block customer-identifying data from reaching public open-source repositories.
+
+**Observability and incident response**
+
+- Run metrics, logs, and alerting (VictoriaMetrics, VictoriaLogs, Grafana, Vector, Blackbox Exporter), including ZFS and SMART hardware alerts on bare metal.
+- Own on-call and incident response for production and customer deployments, including root-cause analysis and runbooks.
+
+### Senior Systems Engineer (DevOps) — EPAM Systems
+*Nov 2018 – Aug 2022 · Clients: Amway, Clarivate*
+
+- **Amway:** built the AWS and Kubernetes infrastructure for a move to a microservice architecture, and made CI more than 3× faster by migrating the pipelines to GitHub Actions.
+- **Clarivate:** designed and delivered a scalable CI solution.
+- Made CI/CD, Terraform-based IaC, immutable images (Packer), and quality gates the default delivery model on client projects, across test, development, and production environments.
+- Led a team of 3 engineers for a year: mentored new joiners and was the direct technical contact for clients and vendors.
+- Wrote the runbooks and operations guides the delivery teams worked from.
+
+### Systems Engineer — IQMEN IBS
+*May 2014 – Nov 2018 · Telecom client*
+
+- Designed and deployed scalable Elasticsearch and Hadoop (Cloudera CDH, Spark) clusters on self-provisioned bare-metal servers and networks.
+- Owned database operations (PostgreSQL, Oracle): capacity planning, backups, scheduled maintenance, and performance tuning.
+- Built high-availability load balancing with HAProxy and Keepalived; monitoring with Zabbix.
+- Led a team of 3 engineers for 2 years.
 
 ## Education
 
 **Moscow State University of Information Technologies, Radio Engineering and Electronics (MIREA)** — 2011
-Specialist, Automated Information Processing and Control Systems.
+Specialist degree (5-year), Automated Information Processing and Control Systems.
 
 ## Languages
 
-Russian (native) · English (B2+) · Spanish (B1)
+Russian (native) · English (B2+) · Spanish (B1) · Norwegian (A2)
+
+📄 Full CV as PDF: [Vladimir-Antropov-CV.pdf](Vladimir-Antropov-CV.pdf)
