@@ -108,6 +108,6 @@ Specialist degree (5-year), Automated Information Processing and Control Systems
 
 ## Languages
 
-Russian (native) · English (C1) · Spanish (B1) · Norwegian (A2)
+Russian (native) · English (C1) · Spanish (B1)
 
 📄 Full CV as PDF: [Vladimir-Antropov-CV.pdf](Vladimir-Antropov-CV.pdf)
